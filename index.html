@@ -270,7 +270,7 @@ document.getElementById('f').addEventListener('submit',async e=>{
   form.style.display='none';document.getElementById('ok').classList.add('show');
 });
 
-const T=new Date('2027-02-21T19:00:00+01:00').getTime();
+const T=new Date('2027-02-21T14:30:00+01:00').getTime();
 function tick(){const x=Math.max(0,T-Date.now());const v=[Math.floor(x/864e5),Math.floor(x/36e5)%24,Math.floor(x/6e4)%60,Math.floor(x/1e3)%60];
 ['d','h','m','s'].forEach((k,i)=>document.getElementById(k).textContent=String(v[i]).padStart(2,'0'))}
 tick();setInterval(tick,1000);
