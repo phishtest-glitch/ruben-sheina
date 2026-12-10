@@ -276,7 +276,7 @@ function tick(){const x=Math.max(0,T-Date.now());const v=[Math.floor(x/864e5),Ma
 tick();setInterval(tick,1000);
 
 function addCal(){
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Fiancailles//FR','BEGIN:VEVENT','UID:'+Date.now()+'@sheina-ruben','DTSTAMP:20270101T000000Z','DTSTART;TZID=Europe/Paris:20270221T190000','DTEND;TZID=Europe/Paris:20270222T000000','SUMMARY:Fiançailles de Sheïna Braha & Ruben','DESCRIPTION:Accueil des invités à 19h00','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Fiancailles//FR','BEGIN:VEVENT','UID:'+Date.now()+'@sheina-ruben','DTSTAMP:20261210T000000Z','DTSTART;TZID=Europe/Paris:20270221T143000','SUMMARY:Fiançailles de Sheïna Braha & Ruben','LOCATION:Beth Habad de Levallois-Perret\\, 129 rue Édouard Vaillant\\, 92300 Levallois-Perret','DESCRIPTION:Accueil des invités à partir de 14h30','END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Fiancailles_Sheina_Ruben.ics';document.body.appendChild(a);a.click();a.remove();
 }
 
